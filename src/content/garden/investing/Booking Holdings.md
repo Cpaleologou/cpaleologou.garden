@@ -534,6 +534,10 @@ The main risk that remains is Risk 1C, the fee Booking pays an agent on customer
 
 What I don't know are on two question I struggle to answer with confidence: whether the agent layer consolidates into one dominant assistant, and how much bargaining leverage Booking keeps against it. The worst outcome needs both to go against Booking. This therefore be the bear case in the valuation section of the memo. 
 
+## Risks 2 / 3: Regulation & Demand Shocks
+
+In 2024, the EU Court of Justice (CJEU) deemed narrow rate-parity clauses, used by Booking.com, to be non-competitive and illegal. In simple terms, this meant that Booking.com, and other OTA platforms, could not contractually restrict hotels from offering preferred rates on their own website, versus what was offered on an aggregation platform.[^64] This action directly targets the disintermediation and multi-home risks discussed in the moat section above. While it appears to have had limited impact on Booking to date, it also represents an increasing series of regulatory scrutiny by the EU towards online travel agencies and Booking.com specifically. Thus, The second-largest risk after AI agents, in my opinion, regards the increasing scrutiny of Booking.com by European regulators and potential regulation that restricts Booking's ability to compete or grow in the future. 
+
 ---
 
 # 5. Management & Capital Allocation
@@ -690,3 +694,4 @@ Operating Invested Capital, December 31, 2025[^18]
 [^61]: https://www.travelnews.ch/english-corner/26794-search-on-booking-but-book-directly.html
 [^62]: https://www.hotrec.eu/media/static/files/import/all_news_2026_2026_35/full-study_european-hotel-distribution-study-2026_hotrec.pdf, pg. 16
 [^63]: https://www.youtube.com/watch?v=AcFE-uESAy8
+[^64]: https://legalblogs.wolterskluwer.com/competition-blog/case-c-26423-bookingcom-ancillary-restraints-and-market-definition-in-the-platform-economy/?__readwiseLocation=
